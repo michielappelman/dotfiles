@@ -15,6 +15,7 @@ uname -s | grep -q "_NT-" && export WINDOWS=1
 for DOTFILE in * config/*; do
   case "$DOTFILE" in
     LICENSE | config | script | *.txt | *.md) continue ;;
+    config/alacritty | config/hypr | config/waybar) [ "$MACOS" = 1 ] && continue ;;
   esac
   [ -e "$DOTFILE" ] || continue
 

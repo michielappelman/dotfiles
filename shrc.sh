@@ -76,7 +76,7 @@ then
   alias finder-hide="setfile -a V"
 
   # Cloudflare WARP certs
-  . /Users/michiel/.local/share/cloudflare-warp-certs/config.sh
+  [ -f "$HOME/.local/share/cloudflare-warp-certs/config.sh" ] && . "$HOME/.local/share/cloudflare-warp-certs/config.sh"
 elif [ $LINUX ]
 then
   alias su="/bin/su -"
